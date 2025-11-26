@@ -1,0 +1,12 @@
+C:\LIG3\Vb.net\stock\bin\Debug\stock.exe.config
+C:\LIG3\Vb.net\stock\bin\Debug\stock.exe
+C:\LIG3\Vb.net\stock\bin\Debug\stock.pdb
+C:\LIG3\Vb.net\stock\bin\Debug\stock.xml
+C:\LIG3\Vb.net\stock\obj\Debug\stock.vbproj.AssemblyReference.cache
+C:\LIG3\Vb.net\stock\obj\Debug\stock.Form1.resources
+C:\LIG3\Vb.net\stock\obj\Debug\stock.Resources.resources
+C:\LIG3\Vb.net\stock\obj\Debug\stock.vbproj.GenerateResource.cache
+C:\LIG3\Vb.net\stock\obj\Debug\stock.vbproj.CoreCompileInputs.cache
+C:\LIG3\Vb.net\stock\obj\Debug\stock.exe
+C:\LIG3\Vb.net\stock\obj\Debug\stock.xml
+C:\LIG3\Vb.net\stock\obj\Debug\stock.pdb
